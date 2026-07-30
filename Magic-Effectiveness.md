@@ -6,10 +6,10 @@
 | Jump    |  28–48¹ |  24–48¹ |   18–44 |   18–44 |   12–28 |    8–22 |    6–16 |    4–10 |
 | Life    |  42–64¹ |  42–64¹ |  36–48¹ |  36–48¹ |  30–48¹ |  30–48¹ |  30–48¹ |  30–48¹ |
 | Fairy   |  48–80¹ |  48–80¹ |  36–64¹ |  36–64¹ |   24–56 |   24–56 |   24–56 |   24–56 |
-| Fire³   | 72–120² |  48–112 |   36–84 |   18–42 |    8–22 |    8–22 |    8–22 |    8–22 |
+| Fire⁴   | 72–120² |  48–112 |   36–84 |   18–42 |    8–22 |    8–22 |    8–22 |    8–22 |
 | Reflect | 72–120² | 72–120² |  48–80¹ |   28–66 |   24–56 |   18–44 |   14–32 |    8–22 |
 | Spell   | 72–120² | 66–120² | 56–120² |  48–64¹ |  28–64¹ |   18–44 |   14–32 |    8–22 |
-| Thunder | 72–120² | 72–120² | 72–120² | 72–120² |  72–96¹ |  72–80¹ |      72 |      64 |
+| Thunder | 72–120² | 72–120² | 72–120² | 72–120² |  72–96¹ |  72–80¹ |     72³ |      64 |
 
 Note: A spell's cost never increases when magic level increases.
 
@@ -17,4 +17,6 @@ Note: A spell's cost never increases when magic level increases.
 
 ² The cost is rolled from the vanilla cost, then limited by 120, the maximum cost. Because of this, values within the range are not equally likely.
 
-³ This is for the plain Fire spell. Linked Fire costs are mixed with the cost of the linked spell.
+³ New fixed cost.
+
+⁴ This is for the plain Fire spell. Linked Fire costs are mixed with the cost of the linked spell.
